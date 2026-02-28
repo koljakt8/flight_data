@@ -1,0 +1,9 @@
+pandas
+streamlit
+streamlit-option-menu
+folium
+streamlit-folium
+matplotlib
+scipy
+numpy
+geopy
